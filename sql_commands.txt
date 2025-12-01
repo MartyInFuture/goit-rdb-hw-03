@@ -1,0 +1,26 @@
+USE mydb;
+
+1.1
+SELECT * from products;
+
+1.2
+SELECT name, phone FROM shippers;
+
+2
+SELECT AVG(price) as avg_price, MIN(price) as min_price, MAX(price) as max_price FROM products;
+
+3
+SELECT DISTINCT category_id, price from products
+ORDER BY price DESC
+LIMIT 10;
+
+4
+SELECT * from products
+WHERE price > 20 AND price < 100;
+
+5
+SELECT supplier_id,
+	COUNT(*) as product_count,
+    AVG(price)
+FROM products
+GROUP BY supplier_id;
